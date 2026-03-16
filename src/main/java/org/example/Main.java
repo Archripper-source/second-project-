@@ -12,7 +12,7 @@ public class Main{
         String name = scanner.nextLine();
         System.out.print("shemoitanet gvari:");
         String lastName = scanner.nextLine();
-        System.out.println("Giorgi Kobakhidze:"+name+""+lastName  + "kjkk");
+        System.out.println(new StringBuilder().append("Gubaz Sanikidze:").append(name).append("").append(lastName).append("Arch").toString());
         scanner.close();
     }
 }
